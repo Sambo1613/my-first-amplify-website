@@ -10,11 +10,17 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>My Personal Portfolio</title>
+  <title>Sambo's Portfolio</title>
 
   <style>
 
-    * { box-sizing: border-box; }
+    * {
+
+      box-sizing: border-box;
+
+      scroll-behavior: smooth;
+
+    }
 
     body {
 
@@ -32,7 +38,7 @@
 
     header {
 
-      background: #102a43;
+      background: #102747;
 
       color: white;
 
@@ -42,13 +48,25 @@
 
     }
 
-    header h1 { font-size: 38px; margin: 0; }
+    header h1 {
 
-    header p { color: #cbd5e1; }
+      font-size: 34px;
+
+      margin: 0 0 10px;
+
+    }
+
+    header p {
+
+      font-size: 19px;
+
+      color: #d5e5fa;
+
+    }
 
     nav {
 
-      background: #173f5f;
+      background: #173b61;
 
       padding: 15px;
 
@@ -64,15 +82,23 @@
 
       margin: 0 12px;
 
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      color: #65c7ff;
+
     }
 
     main {
 
-      max-width: 850px;
+      max-width: 900px;
 
       margin: 30px auto;
 
-      padding: 0 18px;
+      padding: 0 20px;
 
     }
 
@@ -86,35 +112,61 @@
 
       border-radius: 12px;
 
-      box-shadow: 0 3px 12px #0000000d;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.06);
 
     }
 
-    h2 { color: #176b87; }
+    h2 {
+
+      color: #102747;
+
+    }
+
+    .skills {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+    }
 
     .skills span {
 
-      display: inline-block;
+      background: #e4efff;
 
-      background: #e1f2f5;
+      color: #173b61;
 
-      padding: 7px 12px;
-
-      margin: 5px;
+      padding: 9px 16px;
 
       border-radius: 20px;
+
+      font-weight: bold;
 
     }
 
     footer {
 
-      text-align: center;
-
-      background: #102a43;
+      background: #102747;
 
       color: white;
 
-      padding: 20px;
+      text-align: center;
+
+      padding: 22px;
+
+    }
+
+    a {
+
+      color: #1769aa;
+
+    }
+
+    footer a {
+
+      color: #ffffff;
 
     }
 
@@ -126,9 +178,11 @@
 
 <header>
 
-  <h1>Welcome to Sambo's Portfolio</h1>
+  <h1>WELCOME TO SAMBO'S PORTFOLIO</h1>
 
   <p>Aspiring Cloud Engineering Professional</p>
+
+  <p>Learning | Building | Innovating</p>
 
 </header>
 
@@ -150,13 +204,17 @@
 
     <h2>About Me</h2>
 
-    <p>Hello! I am an aspiring technology professional
+    <p>
 
-    learning cloud computing and modern web technologies.
+      Hello! I am an aspiring technology professional
 
-    I am passionate about learning, innovation and
+      learning cloud computing and modern web technologies.
 
-    solving problems through technology.</p>
+      I am passionate about learning, innovation and
+
+      solving problems through technology.
+
+    </p>
 
   </section>
 
@@ -184,9 +242,15 @@
 
     <h2>My Projects</h2>
 
-    <p>My first project is a personal portfolio website
+    <h3>Personal Portfolio Website</h3>
 
-    deployed using AWS Amplify.</p>
+    <p>
+
+      My first project is a personal portfolio website
+
+      deployed using AWS Amplify.
+
+    </p>
 
   </section>
 
@@ -194,7 +258,17 @@
 
     <h2>Contact Me</h2>
 
-    <p>Email: sambohussaini593@gmail.com</p>
+    <p>
+
+      Email:
+
+      <a href="mailto:sambohussaini593@gmail.com">
+
+        sambohussaini593@gmail.com
+
+      </a>
+
+    </p>
 
     <p>Location: Nigeria</p>
 
@@ -204,7 +278,7 @@
 
 <footer>
 
-  <p>&copy; 2026 My Personal Portfolio. All rights reserved.</p>
+  <p>&copy; 2026 Sambo's Portfolio. All Rights Reserved.</p>
 
 </footer>
 
